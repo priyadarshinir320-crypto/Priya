@@ -1,0 +1,20 @@
+Training: Used to teach the model.
+Testing: Used to check model performance.
+Cross-validation: Helps evaluate how well a model performs on different subsets of data.
+Models: Learn patterns from data to make predictions.
+3. Lecture 2 – Command-line Environment
+This topic explains how to interact with a computer using text commands instead of graphical buttons.
+It covers:
+Basic terminal commands.
+Navigating files and folders.
+Creating and managing files.
+Running programs through the command line.
+Nonsquare Matrices as Transformations Between Dimensions
+A nonsquare matrix has a different number of rows and columns. It can transform vectors from one dimension to another, such as 2D to 3D.
+2. Dot Products and Duality
+The dot product is a mathematical operation used to find the relationship between two vectors. It helps calculate angles, projections and similarities between vectors.
+3. Cross Products
+The cross product is an operation performed on two 3D vectors to produce a new vector perpendicular to both vectors.
+4. HTTP vs HTTPS Explained
+HTTP: A protocol used to transfer data between a web browser and a web server.
+HTTPS: A secure version of HTTP that uses encryption to protect data during communication.
