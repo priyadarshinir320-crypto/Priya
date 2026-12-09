@@ -1,0 +1,20 @@
+Lecture 9 (Decision Trees & Ensembles): Trees split data by feature questions to reduce impurity but overfit easily. Bagging/random forests average many trees to cut variance; boosting builds trees sequentially to cut bias.
+
+Lecture 11 (Backprop & Improving NNs): Backprop uses the chain rule to compute gradients for all weights. Training improves with ReLU activations, good initialization, optimizers like Adam, and regularization (dropout, weight decay, batch norm).
+
+Command-line Environment (Part 2)
+The command-line environment allows us to interact with the computer using text commands. It helps us navigate directories, manage files, and execute tasks efficiently through the terminal.
+
+Cross Products in the Light of Linear Transformations
+The cross product is an operation between two vectors that produces a perpendicular vector. Linear transformations help us understand how vectors change in direction, magnitude, and orientation in 3D space.
+
+Cramer's Rule is a method used to solve systems of linear equations using determinants. Geometrically, it helps find the point where two or more lines or planes intersect.
+
+Change of Basis
+Change of basis is the process of representing a vector using a different set of basis vectors. It helps express the same vector in different coordinate systems.
+
+HTTP Status Codes
+HTTP status codes are three-digit numbers sent by a server to indicate the result of a client's request. They are classified into informational, success, redirection, client error, and server error codes.
+
+HTTP 1 vs HTTP 2 vs HTTP 3
+HTTP/1 uses separate requests and responses, HTTP/2 improves speed through multiplexing, and HTTP/3 uses QUIC for faster and more reliable communication.
