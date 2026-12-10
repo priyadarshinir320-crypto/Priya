@@ -1,0 +1,22 @@
+It helps developers maintain different versions of a project.
+It allows multiple developers to work on the same project.
+Git supports tracking changes, branching, merging and collaboration.
+Important Git terms:
+Repository: Stores project files and their history.
+Commit: Saves changes.
+Branch: Creates a separate line of development.
+Clone: Copies a repository.
+Push: Uploads local changes to a remote repository.
+Pull: Downloads changes from a remote repository.
+3. REST API – System Design
+REST API stands for Representational State Transfer Application Programming Interface.
+It allows two applications to communicate with each other over the internet.
+It uses HTTP methods to perform different operations.
+REST APIs commonly exchange data in JSON format.
+They are widely used in web applications and mobile applications.
+Common HTTP methods:
+GET: Retrieves data.
+POST: Creates new data.
+PUT: Updates existing data.
+DELETE: Removes data.
+Example: A weather application uses a REST API to retrieve weather information from a server.
